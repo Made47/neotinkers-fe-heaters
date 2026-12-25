@@ -50,12 +50,6 @@ for y, row in enumerate(core):
     for x, col in enumerate(row):
         glow.putpixel((x + 6, y + 6), rgb(col))
 save(glow, 'heater_glow')
-energy = Image.new('RGBA', (16, 16))
-for y in range(16):
-    for x in range(16):
-        energy.putpixel((x, y), rgb(['d8140e', 'c00f0b', '8a0806', 'c00f0b'][y % 4]))
-save(energy, 'energy')
-
 # Modele
 FACES = ['north', 'east', 'south', 'west', 'up', 'down']
 def cube(tex):
@@ -103,21 +97,14 @@ both = [f'{ID}:{k}_electric_heater' for k in HEATERS]
 write('data/tconstruct/tags/block/fuel_tanks.json', {'values': both})
 write('data/minecraft/tags/block/mineable/pickaxe.json', {'values': both})
 
-# Paliwo: 2000 FE starcza na 10 jednostek ciepła, piec zużywa jedną co 4 ticki
-write(f'data/{ID}/recipe/fuel/energy.json', {
-    'type': 'tconstruct:melting_fuel', 'fluid': {'fluid': f'{ID}:energy', 'amount': 2000},
-    'duration': 10, 'temperature': 1500, 'rate': 15})
-write(f'data/{ID}/tags/fluid/energy.json', {'values': [f'{ID}:energy']})
-write(f'assets/{ID}/mantle/fluid_tooltips/energy.json', {'tag': f'{ID}:energy', 'units': [{'key': f'gui.{ID}.fluid.fe', 'needed': 1}]})
-
 LANG = {
     'en_us': ['Seared Electric Heater', 'Heats a smeltery or melter with FE', 'Scorched Electric Heater', 'Heats a foundry or alloyer with FE',
-              'Electric Heat', 'Energy: %s / %s FE'],
+              'Energy: %s / %s FE'],
     'pl_pl': ['Suszony kamienny grzejnik elektryczny', 'Ogrzewa piec metalurgiczny lub topniczy energią FE', 'Palony kamienny grzejnik elektryczny', 'Ogrzewa odlewnię lub topiarkę energią FE',
-              'Ciepło elektryczne', 'Energia: %s / %s FE'],
+              'Energia: %s / %s FE'],
 }
-for lang, (s, st, c, ct, fluid, msg) in LANG.items():
+for lang, (s, st, c, ct, msg) in LANG.items():
     write(f'assets/{ID}/lang/{lang}.json', {
         f'block.{ID}.seared_electric_heater': s, f'block.{ID}.seared_electric_heater.tooltip': st,
         f'block.{ID}.scorched_electric_heater': c, f'block.{ID}.scorched_electric_heater.tooltip': ct,
-        f'fluid_type.{ID}.energy': fluid, f'gui.{ID}.fluid.fe': '%s FE', f'message.{ID}.energy': msg})
+        f'message.{ID}.energy': msg})

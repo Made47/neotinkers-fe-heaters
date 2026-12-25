@@ -2,7 +2,7 @@ package pl.geesio.feheaters;
 
 import net.neoforged.neoforge.energy.IEnergyStorage;
 
-/** Bufor grzejnika. Z zewnątrz można tylko wkładać; wyjmuje jedynie {@link HeaterFuel}. */
+/** Bufor grzejnika. Z zewnątrz można tylko wkładać; energię zużywa jedynie piec, przez {@link ElectricBurner}. */
 public abstract class HeaterEnergy implements IEnergyStorage {
     private int stored;
 
@@ -11,6 +11,9 @@ public abstract class HeaterEnergy implements IEnergyStorage {
     protected abstract int maxInput();
 
     protected abstract void onChanged();
+
+    /** Piec właśnie pobrał energię */
+    protected abstract void onHeat();
 
     public void load(int stored) {
         this.stored = Math.max(0, stored);
@@ -22,6 +25,7 @@ public abstract class HeaterEnergy implements IEnergyStorage {
         if (taken > 0) {
             stored -= taken;
             onChanged();
+            onHeat();
         }
         return taken;
     }

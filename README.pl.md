@@ -15,10 +15,11 @@ Receptura: 4 suszone lub palone cegły w rogach, 4 sztabki złota po bokach, blo
 
 ## Ustawienia
 
-Grzejnik daje 1500 °C i szybkość 15, tyle co płomienna krew. 2000 FE starcza na 10 jednostek ciepła. Piec topniczy pobiera 50 FE/t, a piec metalurgiczny i odlewnia tym więcej, im są większe.
+Piec pobiera FE prosto z grzejników i tylko wtedy, gdy pracuje. Grzejniki mają pierwszeństwo przed innym paliwem, a gdy zabraknie energii, zbiorniki z lawą przejmują grzanie.
 
-- Koszt, temperatura i szybkość są w recepturze `feheaters:fuel/energy`. Zmienisz je paczką danych albo KubeJS, zobacz [przykład](examples/kubejs/server_scripts/fe_heaters.js).
-- Pojemność (100 000 FE) i największa ilość przyjmowana naraz (10 000 FE) są w konfiguracji serwera `feheaters-server.toml`.
+Piec topniczy i topiarka zużywają 50 FE/t. Piec metalurgiczny i odlewnia zużywają wielokrotność tej wartości, rosnącą z ich wielkością tak jak przy innych paliwach. Grzejnik daje 1500 °C i szybkość 15, tyle co płomienna krew.
+
+Wszystko zmienisz w konfiguracji serwera `feheaters-server.toml`: `energyPerTick`, `temperature`, `speed`, `capacity` (100 000 FE) i `maxInput` (10 000 FE naraz).
 
 ## Budowanie
 

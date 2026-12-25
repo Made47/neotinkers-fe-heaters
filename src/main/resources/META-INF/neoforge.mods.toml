@@ -12,6 +12,9 @@ Electric heaters for the smeltery, foundry, melter and alloyer of Neo Tinkers'. 
 Not an official Tinkers' Construct or Neo Tinkers' mod.
 '''
 
+[[mixins]]
+config="feheaters.mixins.json"
+
 [[dependencies.feheaters]]
 modId="neoforge"
 type="required"

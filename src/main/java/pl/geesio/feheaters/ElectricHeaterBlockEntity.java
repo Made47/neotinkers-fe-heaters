@@ -9,13 +9,13 @@ import net.minecraft.world.level.block.state.BlockState;
 import slimeknights.tconstruct.common.multiblock.IMasterLogic;
 import slimeknights.tconstruct.smeltery.block.entity.component.SmelteryComponentBlockEntity;
 
-/** Część pieca lub odlewni, która podaje energię jako paliwo */
+/** Część pieca lub odlewni, która zasila go energią */
 public class ElectricHeaterBlockEntity extends SmelteryComponentBlockEntity {
     private static final String TAG_ENERGY = "energy";
     /** Co ile ticków wysyłać stan energii do graczy */
     private static final int SYNC_INTERVAL = 10;
     /** Ile ticków grzejnik świeci po pobraniu energii; dłużej niż przerwa między pobraniami */
-    private static final int LIT_TIME = 60;
+    private static final int LIT_TIME = 20;
 
     private final HeaterEnergy energy = new HeaterEnergy() {
         @Override
@@ -33,8 +33,12 @@ public class ElectricHeaterBlockEntity extends SmelteryComponentBlockEntity {
             needsSync = true;
             setChangedFast();
         }
+
+        @Override
+        protected void onHeat() {
+            litTime = LIT_TIME;
+        }
     };
-    private final HeaterFuel fuel = new HeaterFuel(energy, FeHeaters.ENERGY, () -> litTime = LIT_TIME);
 
     private boolean needsSync;
     private int litTime;
@@ -45,10 +49,6 @@ public class ElectricHeaterBlockEntity extends SmelteryComponentBlockEntity {
 
     public HeaterEnergy getEnergy() {
         return energy;
-    }
-
-    public HeaterFuel getFuel() {
-        return fuel;
     }
 
     static void serverTick(Level level, BlockPos pos, BlockState state, ElectricHeaterBlockEntity heater) {

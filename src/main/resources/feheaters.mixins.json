@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "pl.geesio.feheaters.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FuelModuleMixin",
+    "MultitankFuelModuleMixin",
+    "SolidFuelModuleMixin"
+  ],
+  "client": [
+    "GuiFuelModuleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

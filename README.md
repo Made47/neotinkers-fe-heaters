@@ -15,10 +15,11 @@ Recipe: 4 seared or scorched bricks in the corners, 4 gold ingots on the sides, 
 
 ## Settings
 
-Heat is 1500 °C with speed 15, the same as blazing blood. 2000 FE lasts for 10 units of heat. A melter uses 50 FE/t, and a smeltery or foundry uses more the larger it is.
+The structure takes FE straight from the heaters, only while it works. Heaters go before other fuels, and tanks with lava take over when the energy runs out.
 
-- Cost, temperature and speed are in the recipe `feheaters:fuel/energy`. Change it with a data pack or KubeJS, see [the example](examples/kubejs/server_scripts/fe_heaters.js).
-- Capacity (100,000 FE) and the most energy taken at once (10,000 FE) are in the server config `feheaters-server.toml`.
+A melter or alloyer uses 50 FE/t. A smeltery or foundry uses a multiple of that, growing with its size like for other fuels. Heat is 1500 °C with speed 15, the same as blazing blood.
+
+All of it is in the server config `feheaters-server.toml`: `energyPerTick`, `temperature`, `speed`, `capacity` (100,000 FE) and `maxInput` (10,000 FE at once).
 
 ## Build
 
