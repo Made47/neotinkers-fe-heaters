@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_brick": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "tconstruct:seared_brick"
+          }
+        ]
+      }
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "feheaters:seared_electric_heater"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_brick",
+      "has_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "feheaters:seared_electric_heater"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "feheaters:block/heater_lit",
+  "textures": {
+    "bricks": "tconstruct:block/smeltery/seared/bricks"
+  }
+}

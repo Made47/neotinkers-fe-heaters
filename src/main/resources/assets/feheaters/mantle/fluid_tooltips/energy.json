@@ -1,0 +1,9 @@
+{
+  "tag": "feheaters:energy",
+  "units": [
+    {
+      "key": "gui.feheaters.fluid.fe",
+      "needed": 1
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "feheaters:block/heater",
+  "textures": {
+    "bricks": "tconstruct:block/foundry/scorched/bricks"
+  }
+}

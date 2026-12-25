@@ -1,0 +1,59 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+group = 'pl.geesio.feheaters'
+version = "${minecraft_version}-${mod_version}"
+base { archivesName = 'FE-Heaters' }
+java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
+
+repositories {
+    mavenCentral()
+    exclusiveContent {
+        forRepository {
+            ivy {
+                url = 'https://github.com/vancevoj'
+                patternLayout {
+                    artifact "neotinkers/releases/download/v[revision]/NeoTinkers-${minecraft_version}-v[revision].[ext]"
+                    artifact "neomantle/releases/download/v[revision]/neomantle-${minecraft_version}-1.21.0-v[revision].[ext]"
+                }
+                metadataSources { artifact() }
+            }
+        }
+        filter { includeGroup 'vancevoj' }
+    }
+}
+
+neoForge {
+    version = neoforge_version
+    parchment {
+        minecraftVersion = minecraft_version
+        mappingsVersion = parchment_version
+    }
+    runs {
+        client { client() }
+        server { server() }
+    }
+    mods { feheaters { sourceSet sourceSets.main } }
+}
+
+dependencies {
+    compileOnly "vancevoj:neotinkers:${neotinkers_version}"
+    compileOnly "vancevoj:neomantle:${neomantle_version}"
+    // Neo Mantle jest w środku Neo Tinkers'
+    runtimeOnly "vancevoj:neotinkers:${neotinkers_version}"
+}
+
+processResources {
+    inputs.property 'version', mod_version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: mod_version }
+}
+
+jar { from('LICENSE') { rename { 'LICENSE_feheaters' } } }
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

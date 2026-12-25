@@ -1,0 +1,66 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "#bricks",
+    "front": "feheaters:block/heater_front"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bricks",
+          "cullface": "north"
+        },
+        "east": {
+          "texture": "#bricks",
+          "cullface": "east"
+        },
+        "south": {
+          "texture": "#bricks",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#bricks",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#bricks",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#bricks",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#front",
+          "cullface": "north"
+        }
+      }
+    }
+  ]
+}

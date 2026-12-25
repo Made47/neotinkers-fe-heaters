@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="feheaters"
+version="${version}"
+displayName="FE Heaters for Tinkers'"
+authors="Geesio"
+description='''
+Electric heaters for the smeltery, foundry, melter and alloyer of Neo Tinkers'. They run on Forge Energy instead of lava.
+Not an official Tinkers' Construct or Neo Tinkers' mod.
+'''
+
+[[dependencies.feheaters]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.feheaters]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.feheaters]]
+modId="tconstruct"
+type="required"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
