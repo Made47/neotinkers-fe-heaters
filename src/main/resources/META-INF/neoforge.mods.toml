@@ -5,7 +5,7 @@ license="MIT"
 [[mods]]
 modId="feheaters"
 version="${version}"
-displayName="FE Heaters for Tinkers'"
+displayName="Neo Tinkers' FE Heaters"
 authors="Geesio"
 description='''
 Electric heaters for the smeltery, foundry, melter and alloyer of Neo Tinkers'. They run on Forge Energy instead of lava.

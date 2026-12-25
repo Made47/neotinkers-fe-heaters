@@ -1,4 +1,4 @@
-# FE Heaters for Tinkers'
+# Neo Tinkers' FE Heaters
 
 🇬🇧 [In English](README.md)
 
