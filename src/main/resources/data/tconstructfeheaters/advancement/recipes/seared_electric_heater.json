@@ -14,7 +14,7 @@
     "has_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "feheaters:seared_electric_heater"
+        "recipe": "tconstructfeheaters:seared_electric_heater"
       }
     }
   },
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "feheaters:seared_electric_heater"
+      "tconstructfeheaters:seared_electric_heater"
     ]
   }
 }

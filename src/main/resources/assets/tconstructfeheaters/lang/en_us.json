@@ -1,0 +1,7 @@
+{
+  "block.tconstructfeheaters.seared_electric_heater": "Seared Electric Heater",
+  "block.tconstructfeheaters.seared_electric_heater.tooltip": "Heats a smeltery or melter with FE",
+  "block.tconstructfeheaters.scorched_electric_heater": "Scorched Electric Heater",
+  "block.tconstructfeheaters.scorched_electric_heater.tooltip": "Heats a foundry or alloyer with FE",
+  "message.tconstructfeheaters.energy": "Energy: %s / %s FE"
+}

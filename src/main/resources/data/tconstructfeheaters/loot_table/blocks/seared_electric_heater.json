@@ -11,7 +11,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "feheaters:scorched_electric_heater"
+          "name": "tconstructfeheaters:seared_electric_heater"
         }
       ]
     }

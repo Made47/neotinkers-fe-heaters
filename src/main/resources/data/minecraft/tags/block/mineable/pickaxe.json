@@ -1,6 +1,6 @@
 {
   "values": [
-    "feheaters:seared_electric_heater",
-    "feheaters:scorched_electric_heater"
+    "tconstructfeheaters:seared_electric_heater",
+    "tconstructfeheaters:scorched_electric_heater"
   ]
 }

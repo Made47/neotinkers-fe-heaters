@@ -3,7 +3,7 @@ import json, pathlib
 from PIL import Image
 
 ROOT = pathlib.Path('src/main/resources')
-ID = 'feheaters'
+ID = 'tconstructfeheaters'
 
 def write(path, data):
     p = ROOT / path

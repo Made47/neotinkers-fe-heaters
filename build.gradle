@@ -35,7 +35,7 @@ neoForge {
         client { client() }
         server { server() }
     }
-    mods { feheaters { sourceSet sourceSets.main } }
+    mods { tconstructfeheaters { sourceSet sourceSets.main } }
 }
 
 dependencies {
@@ -50,7 +50,7 @@ processResources {
     filesMatching('META-INF/neoforge.mods.toml') { expand version: mod_version }
 }
 
-jar { from('LICENSE') { rename { 'LICENSE_feheaters' } } }
+jar { from('LICENSE') { rename { 'LICENSE_tconstructfeheaters' } } }
 
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 tasks.withType(AbstractArchiveTask).configureEach {

@@ -19,7 +19,7 @@ The structure takes FE straight from the heaters, only while it works. Heaters g
 
 A melter or alloyer uses 50 FE/t. A smeltery or foundry uses a multiple of that, growing with its size like for other fuels. Heat is 1500 °C with speed 15, the same as blazing blood.
 
-All of it is in the server config `feheaters-server.toml`: `energyPerTick`, `temperature`, `speed`, `capacity` (100,000 FE) and `maxInput` (10,000 FE at once).
+All of it is in the server config `tconstructfeheaters-server.toml`: `energyPerTick`, `temperature`, `speed`, `capacity` (100,000 FE) and `maxInput` (10,000 FE at once).
 
 ## Build
 

@@ -3,7 +3,8 @@
   "render_type": "minecraft:cutout",
   "textures": {
     "particle": "#bricks",
-    "front": "feheaters:block/heater_front"
+    "front": "tconstructfeheaters:block/heater_front_lit",
+    "glow": "tconstructfeheaters:block/heater_glow"
   },
   "elements": [
     {
@@ -59,6 +60,28 @@
         "north": {
           "texture": "#front",
           "cullface": "north"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#glow",
+          "cullface": "north",
+          "neoforge_data": {
+            "block_light": 15,
+            "sky_light": 15
+          }
         }
       }
     }

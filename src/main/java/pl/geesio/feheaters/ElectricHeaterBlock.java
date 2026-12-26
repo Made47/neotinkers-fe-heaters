@@ -51,7 +51,7 @@ public class ElectricHeaterBlock extends OrientableSmelteryBlock {
         }
         if (!level.isClientSide) {
             HeaterEnergy energy = heater.getEnergy();
-            player.displayClientMessage(Component.translatable("message.feheaters.energy",
+            player.displayClientMessage(Component.translatable("message.tconstructfeheaters.energy",
                 String.format("%,d", energy.getEnergyStored()), String.format("%,d", energy.getMaxEnergyStored())), true);
         }
         return InteractionResult.sidedSuccess(level.isClientSide);

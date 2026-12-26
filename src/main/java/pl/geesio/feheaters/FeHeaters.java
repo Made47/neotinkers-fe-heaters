@@ -23,9 +23,13 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import slimeknights.tconstruct.smeltery.block.component.SearedBlock;
 
+import java.util.List;
+
 @Mod(FeHeaters.MOD_ID)
 public class FeHeaters {
-    public static final String MOD_ID = "feheaters";
+    public static final String MOD_ID = "tconstructfeheaters";
+    /** ID sprzed wersji 1.2.0 */
+    private static final String OLD_ID = "feheaters";
 
     private static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(MOD_ID);
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MOD_ID);
@@ -47,6 +51,14 @@ public class FeHeaters {
     private static final ResourceKey<CreativeModeTab> SMELTERY_TAB = ResourceKey.create(Registries.CREATIVE_MODE_TAB, ResourceLocation.fromNamespaceAndPath("tconstruct", "smeltery"));
 
     public FeHeaters(IEventBus bus, ModContainer container) {
+        // bloki i przedmioty ze światów z poprzednich wersji
+        for (DeferredHolder<?, ?> holder : List.of(SEARED_HEATER, SCORCHED_HEATER)) {
+            ResourceLocation old = ResourceLocation.fromNamespaceAndPath(OLD_ID, holder.getId().getPath());
+            BLOCKS.addAlias(old, holder.getId());
+            ITEMS.addAlias(old, holder.getId());
+        }
+        BLOCK_ENTITIES.addAlias(ResourceLocation.fromNamespaceAndPath(OLD_ID, HEATER_ENTITY.getId().getPath()), HEATER_ENTITY.getId());
+
         BLOCKS.register(bus);
         ITEMS.register(bus);
         BLOCK_ENTITIES.register(bus);

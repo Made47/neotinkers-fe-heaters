@@ -19,7 +19,7 @@ Piec pobiera FE prosto z grzejników i tylko wtedy, gdy pracuje. Grzejniki mają
 
 Piec topniczy i topiarka zużywają 50 FE/t. Piec metalurgiczny i odlewnia zużywają wielokrotność tej wartości, rosnącą z ich wielkością tak jak przy innych paliwach. Grzejnik daje 1500 °C i szybkość 15, tyle co płomienna krew.
 
-Wszystko zmienisz w konfiguracji serwera `feheaters-server.toml`: `energyPerTick`, `temperature`, `speed`, `capacity` (100 000 FE) i `maxInput` (10 000 FE naraz).
+Wszystko zmienisz w konfiguracji serwera `tconstructfeheaters-server.toml`: `energyPerTick`, `temperature`, `speed`, `capacity` (100 000 FE) i `maxInput` (10 000 FE naraz).
 
 ## Budowanie
 

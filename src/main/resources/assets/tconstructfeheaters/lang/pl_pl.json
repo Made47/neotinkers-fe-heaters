@@ -1,0 +1,7 @@
+{
+  "block.tconstructfeheaters.seared_electric_heater": "Suszony kamienny grzejnik elektryczny",
+  "block.tconstructfeheaters.seared_electric_heater.tooltip": "Ogrzewa piec metalurgiczny lub topniczy energią FE",
+  "block.tconstructfeheaters.scorched_electric_heater": "Palony kamienny grzejnik elektryczny",
+  "block.tconstructfeheaters.scorched_electric_heater.tooltip": "Ogrzewa odlewnię lub topiarkę energią FE",
+  "message.tconstructfeheaters.energy": "Energia: %s / %s FE"
+}

@@ -72,7 +72,7 @@ public abstract class GuiFuelModuleMixin {
     private void feheaters$energyTooltip(GuiGraphics graphics, int mouseX, int mouseY, boolean hasTank, CallbackInfo ci) {
         if (!hasFuelSlot && feheaters$visible && isHovered(mouseX - screen.getGuiLeft(), mouseY - screen.getGuiTop())) {
             graphics.renderComponentTooltip(Minecraft.getInstance().font, List.of(
-                Component.translatable("message.feheaters.energy", String.format("%,d", feheaters$stored), String.format("%,d", feheaters$capacity)),
+                Component.translatable("message.tconstructfeheaters.energy", String.format("%,d", feheaters$stored), String.format("%,d", feheaters$capacity)),
                 Component.translatable("gui.tconstruct.melting.fuel.temperature", HeaterConfig.TEMPERATURE.get()).withStyle(ChatFormatting.GRAY, ChatFormatting.ITALIC)
             ), mouseX, mouseY);
             ci.cancel();

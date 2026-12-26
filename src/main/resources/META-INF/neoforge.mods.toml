@@ -3,7 +3,7 @@ loaderVersion="[4,)"
 license="MIT"
 
 [[mods]]
-modId="feheaters"
+modId="tconstructfeheaters"
 version="${version}"
 displayName="Neo Tinkers' FE Heaters"
 authors="Geesio"
@@ -13,23 +13,23 @@ Not an official Tinkers' Construct or Neo Tinkers' mod.
 '''
 
 [[mixins]]
-config="feheaters.mixins.json"
+config="tconstructfeheaters.mixins.json"
 
-[[dependencies.feheaters]]
+[[dependencies.tconstructfeheaters]]
 modId="neoforge"
 type="required"
 versionRange="[21.1.0,)"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.feheaters]]
+[[dependencies.tconstructfeheaters]]
 modId="minecraft"
 type="required"
 versionRange="[1.21.1,1.21.2)"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.feheaters]]
+[[dependencies.tconstructfeheaters]]
 modId="tconstruct"
 type="required"
 versionRange="[0,)"
